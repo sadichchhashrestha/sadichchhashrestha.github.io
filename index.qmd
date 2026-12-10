@@ -16,7 +16,7 @@ title: ""
 
 <p class="social-links">
 
-<a href="https://drive.google.com/file/d/1QIpFf0Gu8kx0BlDfi5rKYSHG8LOzHQVR/view?usp=sharing" target="_blank"> {{< fa file-pdf >}} CV </a> <br>
+<a href="https://drive.google.com/file/d/1OZDDbkHA3kKjy0AJ_9xWgakjZbEVAy7v/view?usp=sharing" target="_blank"> {{< fa file-pdf >}} CV </a> <br>
 
 <!-- <a href="https://scholar.google.com/" target="_blank"> {{< fa brands google-scholar >}} Google Scholar </a> <br> -->
 
